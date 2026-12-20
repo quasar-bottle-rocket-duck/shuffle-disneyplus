@@ -1,0 +1,32 @@
+{
+  "name": "shuffle-disneyplus",
+  "version": "1.1.0",
+  "description": "Shuffle+ bookmarklet: plays a random episode of the Disney+ series you're on, from the series page or the player.",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/quasar-bottle-rocket-duck/shuffle-disneyplus",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/quasar-bottle-rocket-duck/shuffle-disneyplus.git"
+  },
+  "bugs": {
+    "url": "https://github.com/quasar-bottle-rocket-duck/shuffle-disneyplus/issues"
+  },
+  "keywords": [
+    "bookmarklet",
+    "disney-plus",
+    "shuffle",
+    "random-episode"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check src/shuffle-plus.js && node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "terser": "^5.36.0"
+  }
+}
