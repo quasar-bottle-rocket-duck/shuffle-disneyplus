@@ -20,8 +20,7 @@
     "random-episode"
   ],
   "scripts": {
-    "build": "node scripts/build.mjs",
-    "check": "node --check src/shuffle-plus.js && node scripts/build.mjs"
+    "build": "node scripts/build.mjs"
   },
   "engines": {
     "node": ">=18"

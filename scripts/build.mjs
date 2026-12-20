@@ -70,7 +70,6 @@ const page = `<!doctype html>
 
 await mkdir(new URL("dist/", root), { recursive: true });
 await mkdir(new URL("docs/", root), { recursive: true });
-await writeFile(new URL("dist/shuffle-plus.min.js", root), `${code}\n`);
 await writeFile(new URL("dist/shuffle-plus.bookmarklet.txt", root), `${bookmarklet}\n`);
 await writeFile(new URL("docs/index.html", root), page);
 

@@ -49,18 +49,10 @@ Requires Node.js 18 or later.
 
 ```sh
 npm install
-npm run build   # writes dist/ and docs/index.html from src/shuffle-plus.js
-npm run check   # syntax check + build (what CI runs)
+npm run build
 ```
 
-Edit only `src/shuffle-plus.js`; everything in `dist/` and `docs/` is generated. Commit the regenerated files with your change, because CI fails if they're out of date.
-
-| File | Purpose |
-| --- | --- |
-| `src/shuffle-plus.js` | Readable source |
-| `dist/shuffle-plus.min.js` | Minified script |
-| `dist/shuffle-plus.bookmarklet.txt` | Ready-to-paste `javascript:` URL |
-| `docs/index.html` | Install page for GitHub Pages |
+Edit only `src/shuffle-plus.js`. The build minifies it and regenerates `dist/shuffle-plus.bookmarklet.txt` (the paste-ready `javascript:` URL) and `docs/index.html` (the install page). Commit the regenerated files along with your change.
 
 To publish the install page, enable GitHub Pages under **Settings → Pages**, with source **Deploy from a branch**, branch `main`, and folder `/docs`.
 
